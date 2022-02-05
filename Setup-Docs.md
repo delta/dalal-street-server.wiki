@@ -68,7 +68,7 @@ Proto files have to be built and converted to .pb.go files so that it can be use
 
 Go to dalal-street-server root directory and run this command
 ```
-./build_proto.sh
+./scripts/build_proto.sh
 ```
 
 ## Migrations
