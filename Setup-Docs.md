@@ -55,6 +55,13 @@ cd $GOPATH/src/github.com/delta/dalal-street-server/
 go get ./...
 ```
 
+## Setup submodules
+
+```
+git submodule init
+git submodule update --recursive
+```
+
 ## Building Proto files
 
 Proto files have to be built and converted to .pb.go files so that it can be used imported and used in our .go files
